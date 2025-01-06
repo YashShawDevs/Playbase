@@ -59,7 +59,7 @@ This project is a media player application integrated with an Oracle XE database
 
 4. **Configure the Database Connection:**
 
- See the [Configuration](#configuration) section below.
+    See the [Configuration](#configuration) section below.
 
 5. Run the Application:
 ```js
@@ -68,7 +68,7 @@ node server.js
 
 6. **Access the Application:**
 
-- Open a web browser and navigate to
+   Open a web browser and navigate to
   ```bash
   http://localhost:3000
 
@@ -117,7 +117,7 @@ CREATE TABLE videos (
 
 1. Upload Video
 
-- POST /api/videos
+   POST /api/videos
 
 **Request Body:**
 ```bash
@@ -138,7 +138,7 @@ CREATE TABLE videos (
 ```
 2. Fetch Videos
 
-- GET /api/videos
+   GET /api/videos
 
 **Response:**
 ```bash
