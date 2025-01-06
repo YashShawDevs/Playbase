@@ -14,9 +14,9 @@
 
 - [Usage](#usage)
 
-- [Database Schema](#database schema)
+- [Database Schema](#Database_Schema)
 
-- [API Endpoints](#api endpoints)
+- [API Endpoints](#api_endpoints)
 
 - [Troubleshooting](#troubleshooting)
 
