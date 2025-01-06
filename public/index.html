@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Playbase</title>
+  </head>
+  <body>
+
+    <!-- nav bar -->
+    <nav class="flex-div">
+      <div class="nav-left flex-div">
+        <img src="./images/menu.png" class="menu-icon" alt="" srcset="" />
+        <img
+          src="./images/Logo_black_no_bg.png"
+          class="logo"
+          alt=""
+          srcset=""
+        />
+      </div>
+      <div class="nav-middle flex-div">
+        <div class="search-container">
+          <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search by title or tags..." />
+            <button id="search-button">Search</button>
+            </div>
+          </div>
+          <!-- Loading Spinner (Hidden by default) -->
+<div id="loading-spinner" class="spinner-container" style="display: none;">
+  <div class="spinner"></div>
+</div>
+          <!-- Dropdown for displaying search results -->
+<div id="search-dropdown" class="dropdown-container" style="display: none;">
+  <ul id="search-results-list"></ul>
+</div>
+        </div>
+
+        <!-- <img
+          src="./images/voice-search.png"
+          class="mic-icon"
+          alt=""
+          srcset=""
+        /> -->
+      </div>
+      <div class="nav-right flex-div">
+        <img src="./images/upload.png" alt="vedio-upload" srcset="" />
+        <img src="./images/notification.png" alt="notification" srcset="" />
+        <a href="my_acc.html"><img src="./images/nilava.jpeg" class="user-icon" alt="profile" srcset="" /></a>
+      </div>
+    </nav>
+
+    <!-- Side Bar -->
+    <div class="sidebar">
+      <div class="shortcut-links">
+        <a href="index.html" class="active"
+          ><img src="./images/home.png" />
+          <p>Home</p></a
+        >
+        <hr />
+        <div class="hover-efect">
+          <a href="upload.html"
+            ><img src="./images/library.png" />
+            <p>upload</p></a
+          >
+        </div>
+         <!-- <div class="hover-efect">
+          <a href="playlist.html"
+            ><img src="./images/playlist.png" />
+            <p>Playlist</p></a
+          >
+        </div> -->
+        <!--
+        <div class="hover-efect">
+          <a href="#"
+            ><img src="./images/playlist.png" />
+            <p>playlist</p></a
+          >
+        </div> -->
+        <div class="hover-efect">
+          <a href="login.html"
+            ><img src="./images/login.png" />
+            <p>temp-login</p></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Body -->
+    <div id="videos-gallery">
+      <h2>Video Gallery</h2>
+      <div id="videos-container">
+        <!-- new completed-->
+      </div>
+    </div>
+
+    <script src="scripts.js"></script>
+    <script src="side-bar.js"></script>
+  </body>
+</html>

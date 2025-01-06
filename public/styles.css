@@ -1,0 +1,237 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #181818;
+  color: #e5e5e5;
+  font-size: 16px;
+}
+
+/* Header Styles */
+header {
+  background-color: #202020;
+  color: #ffffff;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.search-bar {
+  margin: 1.5rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.search-bar input {
+  padding: 0.75rem;
+  width: 60%;
+  border-radius: 5px;
+  background-color: #303030;
+  color: #e5e5e5;
+  border: 1px solid #555;
+}
+
+.search-bar button {
+  padding: 0.75rem 1.25rem;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.search-bar button:hover {
+  background-color: #990000;
+  transform: scale(1.05);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Dropdown container styling */
+.dropdown-container {
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Dropdown item styling */
+.dropdown-container ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-container li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.dropdown-container li:hover {
+  background-color: #f0f0f0;
+}
+
+/* Feedback Message */
+#feedback-message {
+  text-align: center;
+  margin: 1rem;
+  color: #00e676;
+  font-size: 1.2rem;
+}
+
+#feedback-message.error {
+  color: #ff5252;
+}
+
+/* Upload Section */
+#upload-section {
+  padding: 2rem;
+  background-color: #282828;
+  margin: 3rem auto;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#upload-section h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+#upload-form label {
+  color: #e5e5e5;
+  display: block;
+  margin: 0.5rem 0;
+}
+
+#upload-form input,
+#upload-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #303030;
+  color: #e5e5e5;
+  margin-bottom: 1rem;
+}
+
+#upload-form button {
+  padding: 0.75rem 1.5rem;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#upload-form button:hover {
+  background-color: #990000;
+  transform: scale(1.05);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Video Gallery */
+#video-gallery {
+  padding: 2rem;
+  background-color: #282828;
+  margin: 3rem auto;
+  width: 80%;
+  max-width: 1200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#video-gallery h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+#videos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.video-item {
+  width: calc(33.33% - 1rem);
+  background-color: #303030;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #e5e5e5;
+}
+
+.video-item img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.video-item h3 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.video-item p {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+}
+
+.video-item video {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+/* Style for the delete button */
+.delete-video-btn {
+  background-color: #433d3d; /* Red background */
+  color: white; /* White text */
+  border: none; /* Remove borders */
+  padding: 10px 20px; /* Add padding */
+  font-size: 14px; /* Font size */
+  cursor: pointer; /* Pointer cursor on hover */
+  margin-top: 10px; /* Space above the button */
+  border-radius: 5px; /* Rounded corners */
+  display: inline-block; /* Make the button inline */
+}
+
+.delete-video-btn:hover {
+  background-color: #544d4d; /* Darker red on hover */
+}
+
+.delete-video-btn:focus {
+  outline: none; /* Remove outline when focused */
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .search-bar input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  .search-bar button {
+    width: 100%;
+  }
+  #videos-container {
+    display: block;
+  }
+  .video-item {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
