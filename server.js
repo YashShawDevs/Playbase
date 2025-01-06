@@ -75,9 +75,9 @@ const upload = multer({
 
 // Database connection configuration
 const dbConfig = {
-  user: process.env.DB_USER || "system",
-  password: process.env.DB_PASSWORD || "4493",
-  connectionString: process.env.DB_CONNECTION_STRING || "localhost/XE",
+  user: process.env.DB_USER || "your_username",
+  password: process.env.DB_PASSWORD || "your_password",
+  connectionString: process.env.DB_CONNECTION_STRING || "localhost/XE or localhost/XEPDB1",
 };
 
 // Function to load data on server start
