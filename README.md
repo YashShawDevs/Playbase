@@ -45,6 +45,7 @@ This project is a media player application integrated with an Oracle XE database
    ```bash
    git clone https://github.com/your-repo/media-player.git
    cd media-player
+   ```
 
 2. **Install Dependencies:**
    ```bash
@@ -71,7 +72,7 @@ node server.js
    Open a web browser and navigate to
   ```bash
   http://localhost:3000
-
+```
 ## Configuration
 
 1. Database Connection:
