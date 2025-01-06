@@ -3,25 +3,25 @@ Media Player with Oracle XE Database Integration
 
 ## Table of Contents
 
-# Introduction[#introduction]
+- Introduction[#introduction]
 
-# Features
+- Features
 
-# Requirements
+- Requirements
 
-# Installation
+- Installation
 
-# Configuration
+- Configuration
 
-# Usage
+- Usage
 
-# Database Schema
+- Database Schema
 
-# API Endpoints
+- API Endpoints
 
-# Troubleshooting
+- Troubleshooting
 
-# Contributing
+- Contributing
 
 ## Introduction
 
