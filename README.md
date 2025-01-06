@@ -62,7 +62,7 @@ This project is a media player application integrated with an Oracle XE database
 
     See the [Configuration](#configuration) section below.
 
-5. Run the Application:
+5. **Run the Application:**
 ```js
 node server.js
 ```
@@ -75,7 +75,7 @@ node server.js
 ```
 ## Configuration
 
-1. Database Connection:
+1. **Database Connection:**
 
 **Update config.js with your Oracle XE database connection details:**
 ```js
@@ -86,7 +86,7 @@ node server.js
   };
 ```
 
-2. Environment Variables:
+2. **Environment Variables:**
 
 **Use .env file for sensitive configurations:**
 ```bash
@@ -116,7 +116,7 @@ CREATE TABLE videos (
 ```
 ## API Endpoints
 
-1. Upload Video
+1. **Upload Video**
 
    POST /api/videos
 
@@ -137,7 +137,7 @@ CREATE TABLE videos (
   "data": { "id": 1 }
 }
 ```
-2. Fetch Videos
+2. **Fetch Videos**
 
    GET /api/videos
 
