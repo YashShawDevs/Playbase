@@ -3,7 +3,7 @@ Media Player with Oracle XE Database Integration
 
 ## Table of Contents
 
-- Introduction[#introduction]
+- [Introduction](#introduction)
 
 - Features
 
