@@ -47,45 +47,48 @@ This project is a media player application integrated with an Oracle XE database
    git clone https://github.com/your-repo/media-player.git
    cd media-player
 
-** Install Dependencies:
+2. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
 
-npm install
+3. **Set Up Oracle XE Database:**
 
-** Set Up Oracle XE Database:
+   - Install Oracle XE database if not already installed.
 
-Install Oracle XE database if not already installed.
+   - Create a new user and schema for the media player.
 
-Create a new user and schema for the media player.
+4. **Configure the Database Connection:**
 
-** Configure the Database Connection:
+ See the [Configuration](#configuration) section below.
 
-See the Configuration section below.
+5. Run the Application:
+```javascript
+node server.js
+```
 
-** Run the Application:
+6. **Access the Application:**
 
-npm start
-
-** Access the Application:
-
-Open a web browser and navigate to http://localhost:3000.
+- Open a web browser and navigate to
+  ```bash
+  http://localhost:3000
 
 ## Configuration
 
-** Database Connection:
+1. Database Connection:
 
-Update config.js with your Oracle XE database connection details:
-
-module.exports = {
-  db: {
+**Update config.js with your Oracle XE database connection details:**
+```javascript
+  dbConfig: {
     user: "your_username",
     password: "your_password",
     connectString: "localhost/XEPDB1"
-  }
-};
+  };
+```
 
-** Environment Variables:
+2. Environment Variables:
 
-Use .env file for sensitive configurations:
+**Use .env file for sensitive configurations:**
 
 DB_USER=your_username
 DB_PASSWORD=your_password
