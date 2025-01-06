@@ -1,71 +1,51 @@
 # Playbase Media Player
+# Media Player with Oracle XE Database Integration
 
 ## Table of Contents
+1. [Introduction](#introduction)
+2. [Features](#features)
+3. [Requirements](#requirements)
+4. [Installation](#installation)
+5. [Configuration](#configuration)
+6. [Usage](#usage)
+7. [Database Schema](#database-schema)
+8. [API Endpoints](#api-endpoints)
+9. [Troubleshooting](#troubleshooting)
+10. [Contributing](#contributing)
+11. [License](#license)
 
-- [Introduction](#introduction)
-
-- [Features](#features)
-
-- [Requirements](#requirements)
-
-- [Installation](#installation)
-
-- [Configuration](#configuration)
-
-- [Usage](#usage)
-
-- [Database Schema](#Database_Schema)
-
-- [API Endpoints](#api_endpoints)
-
-- [Troubleshooting](#troubleshooting)
-
-- [Contributing](#contributing)
+---
 
 ## Introduction
-
-This project is a media player application integrated with an Oracle XE database for storing and retrieving media metadata. It allows users to upload, view, and manage video content via a user-friendly interface. It also has capabilities to store basic user credentials.
+This project is a media player application integrated with an Oracle XE database for storing and retrieving media metadata. It allows users to upload, view, and manage video content via a user-friendly interface.
 
 ## Features
-
-Upload videos with metadata (title, description, tags).
-
-Stream videos directly from the application.
-
-Store and retrieve video data using Oracle XE database.
-
-Responsive design for web accessibility.
+- Upload videos with metadata (title, description, tags).
+- Stream videos directly from the application.
+- Store and retrieve video data using Oracle XE database.
+- Responsive design for web accessibility.
 
 ## Requirements
+- **Software Requirements:**
+  - **Node.js** (v16 or higher)
+  - **npm** (v7 or higher)
+  - **Web Browser** (latest version of Chrome, Firefox, or Edge)
 
-** Software Requirements:
+- **Database Requirements:**
+  - **Oracle XE Database** (v18c or higher) installed and running.
+  - A dedicated database user and schema configured for the application.
 
-Node.js (v16 or higher)
-
-npm (v7 or higher)
-
-Web Browser (latest version of Chrome, Firefox, or Edge)
-
-** Database Requirements:
-
-Oracle XE Database (v18c or higher) installed and running.
-
-A dedicated database user and schema configured for the application.
-
-** System Requirements:
-
-Operating System: Windows, macOS, or Linux.
-
-Minimum 4GB RAM (8GB recommended).
-
-At least 500MB free disk space for database storage.
+- **System Requirements:**
+  - Operating System: Windows, macOS, or Linux.
+  - Minimum 4GB RAM (8GB recommended).
+  - At least 500MB free disk space for database storage.
 
 ## Installation
 
-** Clone the Repository:
-
-git clone https://github.com/your-repo/media-player.git
-cd media-player
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/your-repo/media-player.git
+   cd media-player
 
 ** Install Dependencies:
 
