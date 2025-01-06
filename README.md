@@ -1,7 +1,7 @@
 # Playbase Media Player
 Media Player with Oracle XE Database Integration
 
-Table of Contents
+* Table of Contents
 
 Introduction
 
