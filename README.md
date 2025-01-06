@@ -1,31 +1,30 @@
 # Playbase Media Player
-Media Player with Oracle XE Database Integration
 
 ## Table of Contents
 
 - [Introduction](#introduction)
 
-- Features
+- [Features](#features)
 
-- Requirements
+- [Requirements](#requirements)
 
-- Installation
+- [Installation](#installation)
 
-- Configuration
+- [Configuration](#configuration)
 
-- Usage
+- [Usage](#usage)
 
-- Database Schema
+- [Database Schema](#database schema)
 
-- API Endpoints
+- [API Endpoints](#api endpoints)
 
-- Troubleshooting
+- [Troubleshooting](#troubleshooting)
 
-- Contributing
+- [Contributing](#contributing)
 
 ## Introduction
 
-This project is a media player application integrated with an Oracle XE database for storing and retrieving media metadata. It allows users to upload, view, and manage video content via a user-friendly interface.
+This project is a media player application integrated with an Oracle XE database for storing and retrieving media metadata. It allows users to upload, view, and manage video content via a user-friendly interface. It also has capabilities to store basic user credentials.
 
 ## Features
 
@@ -39,7 +38,7 @@ Responsive design for web accessibility.
 
 ## Requirements
 
-Software Requirements:
+** Software Requirements:
 
 Node.js (v16 or higher)
 
@@ -47,13 +46,13 @@ npm (v7 or higher)
 
 Web Browser (latest version of Chrome, Firefox, or Edge)
 
-## Database Requirements:
+** Database Requirements:
 
 Oracle XE Database (v18c or higher) installed and running.
 
 A dedicated database user and schema configured for the application.
 
-## System Requirements:
+** System Requirements:
 
 Operating System: Windows, macOS, or Linux.
 
